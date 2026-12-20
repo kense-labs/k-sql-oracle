@@ -1,6 +1,6 @@
 # k-sql-oracle
 
-K0612 · 商业数据库适配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0612 · 商业数据库适配 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Oracle PL/SQL 存储过程绑定与调用引擎，校验 IN/OUT/INOUT 绑定参数模式与游标行数上限。
 
@@ -11,7 +11,7 @@ Oracle PL/SQL 存储过程绑定与调用引擎，校验 IN/OUT/INOUT 绑定参�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sql_oracle;`：
 
 ```sh
-k add kense-labs/k-sql-oracle --version "^0.1.0"
+k add kense-labs/k-sql-oracle --version "^0.1.1"
 k lock
 k audit
 ```
