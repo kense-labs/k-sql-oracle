@@ -1,0 +1,8 @@
+{
+  "scope": "Oracle PL/SQL 存储过程绑定与调用引擎，校验 IN/OUT/INOUT 绑定参数模式与游标行数上限。",
+  "domain": "过程编号 0..3、参数模式组合与游标行限制 0..4 共 72 组调用状态。",
+  "mutant": [
+    "    if proc_id < 1 || proc_id > 3 {",
+    "    if proc_id < 1 || proc_id >= 3 {"
+  ]
+}
