@@ -1,4 +1,4 @@
-namespace core;
+namespace sql_oracle_core;
 
 import std;
 
