@@ -15,14 +15,14 @@ struct CallOutcome {
     fetched: i64  = 0,
 }
 
-fn oracle_diagnostic(rc: i64) -> const u8[:] {
+inline fn oracle_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "ORA-06550 unknown procedure"; }
     if rc == 2 { return "ORA-01008 invalid bind mode"; }
     return "ORA-01000 invalid fetch limit";
 }
 
-fn call_statement(proc_id: i64, p_in: BindParam, p_out: BindParam&, fetch_limit: i64) -> CallOutcome {
+inline fn call_statement(proc_id: i64, p_in: BindParam, p_out: BindParam&, fetch_limit: i64) -> CallOutcome {
     if proc_id < 1 || proc_id > 3 {
         return CallOutcome { ok: false, rc: 1, out_val: p_out.val, fetched: 0 };
     }
